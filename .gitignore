@@ -1,0 +1,38 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.class
+*.pyc
+*.pyo
+__pycache__/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# Dependency folders
+node_modules/
+venv/
+env/
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+.cache/
